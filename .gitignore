@@ -1,0 +1,20 @@
+# Garmin signing key: never publish
+developer_key
+*.der
+*.pem
+
+# Build output
+bin/
+gen/
+mir/
+internal-mir/
+*.prg
+*.prg.debug.xml
+*.iq
+
+# Old versions and archives
+backup/
+*.zip
+
+# System
+.DS_Store
